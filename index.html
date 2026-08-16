@@ -355,6 +355,20 @@
     loginNew:"Utwórz swoją apteczkę", loginNewD:"Twoja własna apteczka. Podopiecznego dodasz później, jeśli będziesz chcieć.",
     loginWard:"Mam kod od opiekuna", loginWardD:"Wpisz kod, aby zobaczyć swoją apteczkę.",
     wardCodePh:"KOD", wardCodeGo:"Wejdź", wardCodeBad:"Nie znaleziono apteczki dla tego kodu. Sprawdź kod u opiekuna.",
+    logIn:"Zaloguj się", signUp:"Załóż konto", logOut:"Wyloguj się",
+    logInD:"Mam już konto — wejdź na swoje apteczki.",
+    signUpD:"Pierwszy raz tutaj. Załóż konto i utwórz apteczkę.",
+    emailL:"Adres e-mail", emailPh:"twoj@email.pl", passL:"Hasło", passPh:"co najmniej 8 znaków",
+    yourNameL:"Twoje imię", localOnly:"Korzystaj bez konta, tylko na tym urządzeniu",
+    localOnlyD:"Dane zostaną w tej przeglądarce. Bez synchronizacji między urządzeniami.",
+    working:"Chwileczkę…", accountOf:"Konto: {e}",
+    shareT:"Kto ma dostęp", shareBtn:"Udostępnij opiekunowi", shareNew:"Utwórz kod zaproszenia",
+    shareCode:"Podaj ten kod drugiemu opiekunowi. Ważny 7 dni, działa raz.",
+    shareNobody:"Na razie tylko Ty.", shareOwner:"właściciel", shareCarer:"opiekun",
+    shareRevoke:"Odbierz dostęp", shareRevokeQ:"Odebrać dostęp dla {e}?",
+    joinT:"Dołącz do apteczki", joinD:"Masz kod zaproszenia od drugiego opiekuna?",
+    joinGo:"Dołącz", joinOk:"Dołączono do apteczki.",
+    leaveShared:"Zrezygnuj z dostępu", leaveSharedQ:"Zrezygnować z dostępu do apteczki „{n}”?",
     setupTitle:"Twoje konto",
     yourName:"Twoje imię", yourPhone:"Twój numer telefonu", phoneHint:"Podopieczny użyje go w przycisku „Skontaktuj się”.",
     namePh:"np. Anna", phonePh:"np. +48 000 000 000", createAccount:"Rozpocznij",
@@ -437,7 +451,7 @@
     nExpiredStd:"{n} — po terminie od {d}. W apteczce: {q}",
     nExpSm:"Ważność leku {n} mija {m}.", nExpiredSm:"Lek {n} jest po terminie.",
     nLow:"Kończy się {n}. Jest już na liście zakupów.",
-    syncOn:"synchronizacja: włączona", syncOff:"tryb lokalny (bez synchronizacji)",
+    syncOn:"synchronizacja: włączona", syncOff:"tryb lokalny (bez synchronizacji)", syncCloud:"konto: {e}",
     scanBtn:"Skanuj kod z opakowania", scanTitle:"Zeskanuj kod kreskowy", scanHint:"Skieruj aparat na kod na opakowaniu.",
     scanCancel:"Anuluj", scanManual:"Wpisz kod ręcznie", scanManualT:"Kod kreskowy (EAN)", scanCodePh:"np. 5900000000015",
     scanUnsupported:"Ta przeglądarka nie obsługuje skanowania kodów. Możesz wpisać kod ręcznie.",
@@ -447,6 +461,8 @@
     codeUnknown:"Nieznany kod. Wpisz nazwę leku — zapiszę ten kod razem z nim.",
     codeSaved:"Zapamiętano kod dla: {n}", codeRemove:"Usuń kod",
     codeSearching:"Sprawdzam w rejestrze leków…", baseTag:"z rejestru leków",
+    authNoSession:"Serwer nie zwrócił sesji", authBadLogin:"Nieprawidłowy e-mail lub hasło", authTaken:"Konto z tym adresem już istnieje",
+    authWeak:"Hasło musi mieć co najmniej 8 znaków", authNoNet:"Brak połączenia z serwerem kont",
     pharmFind:"Znajdź aptekę", pharmTitle:"Apteki w pobliżu",
     pharmCodePh:"Kod pocztowy lub miasto", pharmSearch:"Szukaj", pharmGeo:"Użyj mojej lokalizacji",
     pharmLoading:"Szukam aptek…", pharmNone:"Nie znaleziono aptek w tej okolicy.",
@@ -465,6 +481,20 @@
     loginNew:"Create your cabinet", loginNewD:"Your own medicine cabinet. You can add someone you care for later.",
     loginWard:"I have a code from my caregiver", loginWardD:"Enter the code to see your cabinet.",
     wardCodePh:"CODE", wardCodeGo:"Enter", wardCodeBad:"No cabinet found for this code. Check the code with your caregiver.",
+    logIn:"Log in", signUp:"Create account", logOut:"Log out",
+    logInD:"I already have an account — open my cabinets.",
+    signUpD:"First time here. Create an account and a cabinet.",
+    emailL:"E-mail address", emailPh:"you@email.com", passL:"Password", passPh:"at least 8 characters",
+    yourNameL:"Your name", localOnly:"Use without an account, on this device only",
+    localOnlyD:"Data stays in this browser. No syncing between devices.",
+    working:"One moment…", accountOf:"Account: {e}",
+    shareT:"Who has access", shareBtn:"Share with a carer", shareNew:"Create invite code",
+    shareCode:"Give this code to the other carer. Valid 7 days, works once.",
+    shareNobody:"Only you for now.", shareOwner:"owner", shareCarer:"carer",
+    shareRevoke:"Revoke access", shareRevokeQ:"Revoke access for {e}?",
+    joinT:"Join a cabinet", joinD:"Got an invite code from another carer?",
+    joinGo:"Join", joinOk:"Joined the cabinet.",
+    leaveShared:"Leave this cabinet", leaveSharedQ:"Leave the cabinet “{n}”?",
     setupTitle:"Your account",
     yourName:"Your name", yourPhone:"Your phone number", phoneHint:"Your ward will use it in the “Get in touch” button.",
     namePh:"e.g. Anna", phonePh:"e.g. +48 000 000 000", createAccount:"Get started",
@@ -547,7 +577,7 @@
     nExpiredStd:"{n} — expired since {d}. In cabinet: {q}",
     nExpSm:"{n} expires {m}.", nExpiredSm:"{n} is past its expiry date.",
     nLow:"{n} is running low. It's already on the shopping list.",
-    syncOn:"sync: on", syncOff:"local mode (no sync)",
+    syncOn:"sync: on", syncOff:"local mode (no sync)", syncCloud:"account: {e}",
     scanBtn:"Scan the code on the box", scanTitle:"Scan barcode", scanHint:"Point the camera at the barcode on the box.",
     scanCancel:"Cancel", scanManual:"Enter code manually", scanManualT:"Barcode (EAN)", scanCodePh:"e.g. 5900000000015",
     scanUnsupported:"This browser can't scan barcodes. You can type the code instead.",
@@ -557,6 +587,8 @@
     codeUnknown:"Unknown code. Enter the medicine name — the code will be saved with it.",
     codeSaved:"Code saved for: {n}", codeRemove:"Remove code",
     codeSearching:"Checking the medicines register…", baseTag:"from the medicines register",
+    authNoSession:"Server returned no session", authBadLogin:"Wrong e-mail or password", authTaken:"An account with this address already exists",
+    authWeak:"Password must be at least 8 characters", authNoNet:"Cannot reach the accounts server",
     pharmFind:"Find a pharmacy", pharmTitle:"Pharmacies nearby",
     pharmCodePh:"Postal code or city", pharmSearch:"Search", pharmGeo:"Use my location",
     pharmLoading:"Searching for pharmacies…", pharmNone:"No pharmacies found in this area.",
@@ -601,7 +633,9 @@
     return c;
   }
   function newProfile(name,color,simple,kind){
-    return {id:uid("p"), name:name, color:color, simple:!!simple, kind:kind||"own",
+    /* w chmurze identyfikator musi być UUID-em, bo taki typ ma kolumna w bazie */
+    var id = (CLOUD.on && window.crypto && crypto.randomUUID) ? crypto.randomUUID() : uid("p");
+    return {id:id, name:name, color:color, simple:!!simple, kind:kind||"own",
       code: kind==="ward"?makeCode():null, meds:[], shopping:[], taken:{}, notified:{}};
   }
   function emptyDb(){
@@ -631,12 +665,68 @@
   }
   var db=loadDb();
 
+  /* ================= konto w chmurze (Supabase) =================
+     Wypełnij oba pola, żeby włączyć konta i współdzielenie apteczek.
+     Puste = aplikacja działa jak dotąd: mini-serwer /data w sieci domowej,
+     a bez niego całkiem lokalnie. Klucz "anon" jest jawny z założenia -
+     dostępu pilnują reguły RLS po stronie bazy, nie ukrycie klucza. */
+  var CLOUD={
+    url:  "https://ltkqbazrjxivvyeghnkh.supabase.co",
+    key:  "sb_publishable_sCjhEjRQu_IJsyxPW7aC8A_YA-GnJiT"
+  };
+  CLOUD.on = !!(CLOUD.url && CLOUD.key);
+
+  var AUTH={ token:null, refresh:null, user:null };
+  var AUTH_KEY="mojaApteczka.auth";
+  function authLoad(){
+    try{ var a=JSON.parse(localStorage.getItem(AUTH_KEY)); if(a&&a.token) AUTH=a; }catch(e){}
+  }
+  function authSave(){
+    try{ localStorage.setItem(AUTH_KEY, JSON.stringify(AUTH)); }catch(e){}
+  }
+  function authClear(){
+    AUTH={token:null, refresh:null, user:null};
+    try{ localStorage.removeItem(AUTH_KEY); }catch(e){}
+  }
+  authLoad();
+
+  /* wywołania do Supabase; zwraca Promise z odpowiedzią JSON albo rzuca Error z komunikatem */
+  function cloudFetch(path, opts){
+    opts = opts || {};
+    var h = {
+      "apikey": CLOUD.key,
+      "Content-Type": "application/json"
+    };
+    if(opts.auth !== false && AUTH.token) h["Authorization"] = "Bearer " + AUTH.token;
+    if(opts.headers) for(var k in opts.headers) h[k]=opts.headers[k];
+    return fetch(CLOUD.url + path, {
+      method: opts.method || "GET",
+      headers: h,
+      body: opts.body ? JSON.stringify(opts.body) : undefined
+    }).then(function(r){
+      return r.text().then(function(txt){
+        var j=null;
+        try{ j = txt ? JSON.parse(txt) : null; }catch(e){}
+        if(!r.ok){
+          var msg = (j && (j.msg || j.message || j.error_description || j.error || j.hint)) || ("Błąd serwera ("+r.status+")");
+          var err = new Error(msg); err.status=r.status; err.body=j; throw err;
+        }
+        return j;
+      });
+    });
+  }
+
   /* ---------------- synchronizacja (mini-serwer /data) ---------------- */
   var SYNC={enabled:false, pushTimer:null, pollTimer:null};
   function persistLocal(){ try{ localStorage.setItem(DB_KEY, JSON.stringify(db)); }catch(e){} }
   function save(){
     db.rev=(db.rev||0)+1; db.updatedBy=device.id;
     persistLocal();
+    if(MODE==="cloud"){
+      clearTimeout(CS.pushTimer);
+      CS.pushTimer=setTimeout(cloudPush, 400);
+      return;
+    }
     if(SYNC.enabled){
       clearTimeout(SYNC.pushTimer);
       SYNC.pushTimer=setTimeout(pushRemote, 350);
@@ -657,7 +747,7 @@
       }).catch(function(){});
     }, 3500);
   }
-  function initSync(cb){
+  function initLanSync(cb){
     var canTry = location.protocol.indexOf("http")===0;
     if(!canTry){ cb(); return; }
     fetch("/data").then(function(r){
@@ -670,6 +760,174 @@
       startPolling();
       cb();
     }).catch(function(){ SYNC.enabled=false; cb(); });
+  }
+
+  /* ================= tryb chmury =================
+     MODE: "cloud" (zalogowany) | "lan" (mini-serwer w domu) | "local" (tylko to urządzenie) */
+  var MODE="local";
+  var CS={ revs:{}, sent:{}, pushTimer:null, pollTimer:null, busy:false };
+
+  /* --- uwierzytelnianie --- */
+  function authSignup(email, pass, name){
+    return cloudFetch("/auth/v1/signup", { auth:false, method:"POST",
+      body:{ email:email, password:pass, data:{ name:name||"" } } }).then(authAdopt);
+  }
+  function authLogin(email, pass){
+    return cloudFetch("/auth/v1/token?grant_type=password", { auth:false, method:"POST",
+      body:{ email:email, password:pass } }).then(authAdopt);
+  }
+  function authAdopt(j){
+    if(!j || !j.access_token) throw new Error(t("authNoSession"));
+    AUTH.token=j.access_token; AUTH.refresh=j.refresh_token||null; AUTH.user=j.user||null;
+    authSave();
+    return AUTH;
+  }
+  function authRefresh(){
+    if(!AUTH.refresh) return Promise.reject(new Error("brak refresh tokenu"));
+    return cloudFetch("/auth/v1/token?grant_type=refresh_token", { auth:false, method:"POST",
+      body:{ refresh_token:AUTH.refresh } }).then(authAdopt);
+  }
+  function authLogout(){
+    var p = AUTH.token ? cloudFetch("/auth/v1/logout",{method:"POST"}).catch(function(){}) : Promise.resolve();
+    return p.then(function(){
+      authClear(); MODE="local";
+      clearInterval(CS.pollTimer); clearTimeout(CS.pushTimer);
+      CS.revs={}; CS.sent={};
+      db=emptyDb(); persistLocal();
+      device.role=null; saveDevice();
+    });
+  }
+  function userLabel(){
+    var u=AUTH.user||{};
+    return (u.user_metadata&&u.user_metadata.name) || (u.email||"").split("@")[0] || "";
+  }
+
+  /* wywołanie do bazy z jednorazową próbą odświeżenia wygasłego tokenu */
+  function api(path, opts){
+    return cloudFetch(path, opts).catch(function(e){
+      if(e.status!==401 || !AUTH.refresh) throw e;
+      return authRefresh().then(function(){ return cloudFetch(path, opts); });
+    });
+  }
+
+  /* --- apteczka w bazie <-> profil w aplikacji --- */
+  function cabToProfile(c){
+    var d=c.data||{};
+    return { id:c.id, name:c.name, kind:c.kind||"own", color:c.color||"#5E8B66",
+             simple:!!c.simple, code:null, owner:c.owner,
+             meds:d.meds||[], shopping:d.shopping||[], taken:d.taken||{}, notified:d.notified||{} };
+  }
+  function profileToData(p){
+    return { meds:p.meds||[], shopping:p.shopping||[], taken:p.taken||{}, notified:p.notified||{} };
+  }
+  function sortProfiles(list){
+    return list.sort(function(a,b){
+      if((a.kind==="own")!==(b.kind==="own")) return a.kind==="own"?-1:1;
+      return (a.name||"").localeCompare(b.name||"","pl");
+    });
+  }
+
+  function cloudLoadAll(){
+    return api("/rest/v1/cabinets?select=*").then(function(rows){
+      rows=rows||[];
+      var profs=sortProfiles(rows.map(cabToProfile));
+      CS.revs={}; CS.sent={};
+      rows.forEach(function(c){
+        CS.revs[c.id]=c.rev;
+        CS.sent[c.id]=JSON.stringify((function(){ var p=cabToProfile(c); return profileToData(p); })());
+      });
+      db.profiles=profs;
+      db.account={ name:userLabel(), phone:db.account?db.account.phone:"" };
+      if(!profById(db.activeId)) db.activeId = profs.length?profs[0].id:null;
+      persistLocal();
+      return profs;
+    });
+  }
+
+  /* zapisujemy tylko te apteczki, które faktycznie się zmieniły */
+  function cloudPush(){
+    if(CS.busy) return Promise.resolve();
+    CS.busy=true;
+    var jobs=[];
+    db.profiles.forEach(function(p){
+      var body=JSON.stringify(profileToData(p));
+      if(CS.revs[p.id]===undefined){
+        jobs.push(api("/rest/v1/cabinets",{method:"POST",
+          headers:{Prefer:"return=representation"},
+          body:{ id:p.id, owner:(AUTH.user||{}).id, name:p.name, kind:p.kind,
+                 color:p.color, simple:!!p.simple, data:profileToData(p), updated_by:device.id }
+        }).then(function(rows){
+          if(rows&&rows[0]){ CS.revs[rows[0].id]=rows[0].rev; CS.sent[rows[0].id]=body; }
+        }));
+      } else if(CS.sent[p.id]!==body){
+        jobs.push(api("/rest/v1/cabinets?id=eq."+encodeURIComponent(p.id),{method:"PATCH",
+          headers:{Prefer:"return=representation"},
+          body:{ name:p.name, color:p.color, simple:!!p.simple,
+                 data:profileToData(p), updated_by:device.id }
+        }).then(function(rows){
+          if(rows&&rows[0]){ CS.revs[rows[0].id]=rows[0].rev; CS.sent[rows[0].id]=body; }
+        }));
+      }
+    });
+    return Promise.all(jobs).catch(function(e){
+      /* brak sieci albo odebrany dostęp - następny zapis spróbuje ponownie */
+    }).then(function(){ CS.busy=false; });
+  }
+
+  function cloudPoll(){
+    CS.pollTimer=setInterval(function(){
+      if(CS.busy) return;
+      api("/rest/v1/cabinets?select=id,rev,updated_by").then(function(rows){
+        var zmiana=false, znane={};
+        (rows||[]).forEach(function(c){
+          znane[c.id]=1;
+          if(CS.revs[c.id]!==c.rev && c.updated_by!==device.id) zmiana=true;
+          if(CS.revs[c.id]===undefined) zmiana=true;          /* ktoś udostępnił nam apteczkę */
+        });
+        Object.keys(CS.revs).forEach(function(id){ if(!znane[id]) zmiana=true; }); /* odebrano dostęp */
+        if(zmiana) cloudLoadAll().then(function(){
+          if(!["addMed","rx","pair","pharm","share"].includes(ui.screen) && !ui.scanning) render();
+        });
+      }).catch(function(){});
+    }, 5000);
+  }
+
+  function cloudDeleteCabinet(id){
+    delete CS.revs[id]; delete CS.sent[id];
+    return api("/rest/v1/cabinets?id=eq."+encodeURIComponent(id),{method:"DELETE"}).catch(function(){});
+  }
+
+  /* --- współdzielenie --- */
+  function cloudInvite(cabinetId, days){
+    return api("/rest/v1/rpc/create_invite",{method:"POST",
+      body:{ cabinet_id:cabinetId, days:days||7 }});
+  }
+  function cloudJoin(code){
+    return api("/rest/v1/rpc/redeem_invite",{method:"POST",
+      body:{ invite_code:String(code||"").trim().toUpperCase() }});
+  }
+  function cloudAccessList(cabinetId){
+    return api("/rest/v1/rpc/list_access",{method:"POST", body:{ cabinet_id:cabinetId }});
+  }
+  function cloudRevoke(cabinetId, userId){
+    return api("/rest/v1/cabinet_access?cabinet=eq."+encodeURIComponent(cabinetId)+
+               "&user_id=eq."+encodeURIComponent(userId),{method:"DELETE"});
+  }
+
+  /* --- wybór trybu: chmura, potem sieć domowa, na końcu samo urządzenie --- */
+  function initSync(cb){
+    if(CLOUD.on && AUTH.token){
+      cloudLoadAll().then(function(){
+        MODE="cloud"; SYNC.enabled=false;
+        device.role=device.role||"user"; saveDevice();
+        cloudPoll(); cb();
+      }).catch(function(e){
+        if(e.status===401){ authClear(); }      /* sesja wygasła - trzeba zalogować ponownie */
+        initLanSync(function(){ MODE=SYNC.enabled?"lan":"local"; cb(); });
+      });
+      return;
+    }
+    initLanSync(function(){ MODE=SYNC.enabled?"lan":"local"; cb(); });
   }
 
   /* ---------------- helpers ---------------- */
@@ -3430,7 +3688,7 @@
     fontClasses();
     var sd=document.getElementById("syncdot");
     sd.hidden=loggedOut;
-    sd.textContent=SYNC.enabled?t("syncOn"):t("syncOff");
+    sd.textContent = MODE==="cloud" ? t("syncCloud",{e:((AUTH.user||{}).email||"")}) : (SYNC.enabled?t("syncOn"):t("syncOff"));
     if(loggedOut){ renderLogin(); return; }
     if(device.role==="podopieczny"){
       var wp=profById(device.wardId);
@@ -3467,6 +3725,7 @@
     else if(ui.screen==="rxResult") renderRxResult(p);
     else if(ui.screen==="settings") renderSettings(p);
     else if(ui.screen==="pair") renderPair();
+    else if(ui.screen==="share") renderShare();
     else if(ui.screen==="pharm") renderPharm(p);
     else renderMain(p);
     window.scrollTo(0,0);
@@ -3494,16 +3753,89 @@
         '<div style="font-size:30px;font-weight:900;line-height:1.15">'+t("appName")+'</div>'+
         '<div style="font-size:15.5px;color:var(--muted);max-width:300px">'+t("tagline")+'</div>'+
       '</div>'+
-      '<div class="field-label" style="font-size:14px">'+t("loginPick")+'</div>'+
+      (CLOUD.on ? loginCloudHtml() : loginLocalHtml())+
+    '</div>';
+    app.innerHTML=h;
+    bindLangBar();
+    if(CLOUD.on) bindLoginCloud(); else bindLoginLocal();
+  }
+
+  /* --- wariant z kontami (Supabase skonfigurowane) --- */
+  function loginCloudHtml(){
+    var reg = ui.authMode==="signup";
+    return '<div class="field-label" style="font-size:14px">'+t(reg?"signUp":"logIn")+'</div>'+
+      '<div class="card" style="display:flex;flex-direction:column;gap:12px">'+
+        (reg?'<div><div class="field-label">'+t("yourNameL")+'</div>'+
+             '<input class="input" id="au-name" autocomplete="name"></div>':'')+
+        '<div><div class="field-label">'+t("emailL")+'</div>'+
+        '<input class="input" id="au-mail" type="email" inputmode="email" autocomplete="username" placeholder="'+t("emailPh")+'"></div>'+
+        '<div><div class="field-label">'+t("passL")+'</div>'+
+        '<input class="input" id="au-pass" type="password" autocomplete="'+(reg?"new-password":"current-password")+'" placeholder="'+t("passPh")+'"></div>'+
+      '</div>'+
+      '<div id="au-err"></div>'+
+      '<button class="btn primary" id="au-go" style="min-height:56px;font-size:17px">'+t(reg?"signUp":"logIn")+'</button>'+
+      '<button class="acct" id="au-swap"><span class="ic">'+(reg?"🔑":"💊")+'</span><span style="flex:1">'+
+        '<span class="t" style="display:block">'+t(reg?"logIn":"signUp")+'</span>'+
+        '<span class="d">'+t(reg?"logInD":"signUpD")+'</span></span></button>'+
+      '<button class="acct" id="au-local"><span class="ic">📴</span><span style="flex:1">'+
+        '<span class="t" style="display:block">'+t("localOnly")+'</span>'+
+        '<span class="d">'+t("localOnlyD")+'</span></span></button>';
+  }
+  function bindLoginCloud(){
+    var err=document.getElementById("au-err");
+    var pokazBlad=function(m){ err.innerHTML='<div class="err" style="margin-top:4px">'+esc(m)+'</div>'; };
+    document.getElementById("au-swap").onclick=function(){
+      ui.authMode = ui.authMode==="signup" ? "login" : "signup";
+      renderLogin();
+    };
+    document.getElementById("au-local").onclick=function(){
+      MODE="local"; device.role="user"; saveDevice();
+      ui.screen="main"; ui.tab="start"; render();
+    };
+    document.getElementById("au-go").onclick=function(){
+      var reg = ui.authMode==="signup";
+      var mail=(document.getElementById("au-mail").value||"").trim();
+      var pass=document.getElementById("au-pass").value||"";
+      var nazwa=reg?((document.getElementById("au-name")||{}).value||"").trim():"";
+      err.innerHTML="";
+      if(!mail || mail.indexOf("@")<1){ pokazBlad(t("emailL")); return; }
+      if(reg && pass.length<8){ pokazBlad(t("authWeak")); return; }
+      if(!pass){ pokazBlad(t("passL")); return; }
+      var btn=document.getElementById("au-go");
+      btn.disabled=true; btn.textContent=t("working");
+      (reg?authSignup(mail,pass,nazwa):authLogin(mail,pass))
+        .then(function(){ return cloudLoadAll(); })
+        .then(function(){
+          MODE="cloud"; device.role="user"; saveDevice();
+          cloudPoll();
+          if(!db.profiles.length){
+            var p=newProfile(t("myPharmacy"),"#5E8B66",false,"own");
+            db.profiles.push(p); db.activeId=p.id; save();
+          }
+          ui.screen="main"; ui.tab="start"; render(); checkNotifications();
+        })
+        .catch(function(e){
+          btn.disabled=false; btn.textContent=t(reg?"signUp":"logIn");
+          var m=String(e.message||"");
+          if(/already registered|already exists/i.test(m)) m=t("authTaken");
+          else if(/Invalid login|invalid_grant|credentials/i.test(m)) m=t("authBadLogin");
+          else if(e.status===0 || /Failed to fetch/i.test(m)) m=t("authNoNet");
+          pokazBlad(m);
+        });
+    };
+  }
+
+  /* --- wariant bez kont: jak dotąd (sieć domowa / to urządzenie) --- */
+  function loginLocalHtml(){
+    return '<div class="field-label" style="font-size:14px">'+t("loginPick")+'</div>'+
       '<button class="acct" id="lg-new"><span class="ic">💊</span><span style="flex:1"><span class="t" style="display:block">'+t("loginNew")+'</span><span class="d">'+t("loginNewD")+'</span></span></button>'+
       '<button class="acct" id="lg-ward"><span class="ic">🔑</span><span style="flex:1"><span class="t" style="display:block">'+t("loginWard")+'</span><span class="d">'+t("loginWardD")+'</span></span></button>'+
       '<div id="lg-code" hidden><div class="codebox">'+
         '<input class="input" id="lg-code-in" maxlength="6" placeholder="'+t("wardCodePh")+'" autocomplete="off">'+
         '<button class="btn primary" id="lg-code-go" style="width:auto;padding:0 22px">'+t("wardCodeGo")+'</button>'+
-      '</div><div id="lg-code-err"></div></div>'+
-    '</div>';
-    app.innerHTML=h;
-    bindLangBar();
+      '</div><div id="lg-code-err"></div></div>';
+  }
+  function bindLoginLocal(){
     document.getElementById("lg-new").onclick=function(){
       device.role="user"; saveDevice();
       ui.screen="main"; ui.tab="start"; render();
@@ -3698,10 +4030,78 @@
         '<div style="font-size:13.5px;color:var(--muted);margin-top:4px">'+t("pairEmptyD")+'</div></div>';
     }
     h+='<button class="prof-add" id="prof-add"><span class="plus">+</span>'+t("pairAdd")+'</button>';
+    if(MODE==="cloud") h+='<button class="prof-add" id="prof-join"><span class="plus">🔑</span>'+t("joinT")+'</button>';
     h+='<button class="btn secondary" id="sheet-logout" style="min-height:48px;margin-top:4px">'+t("logout")+'</button>';
     h+='</div></div>';
     return h;
   }
+  /* ---------------- współdzielenie apteczki z drugim opiekunem ---------------- */
+  function renderShare(){
+    var p=profById(ui.shareFor);
+    if(!p){ ui.screen="main"; render(); return; }
+    var h='<div class="page no-tabs">'+
+      '<div class="form-top"><button class="backlink" id="back"><span class="chev">‹</span> '+t("back")+'</button>'+
+      '<span class="ttl">'+t("shareT")+'</span><span class="spacer"></span></div>'+
+      '<div style="font-size:15px;font-weight:800;margin-bottom:2px">'+esc(profLabel(p))+'</div>';
+
+    /* kod zaproszenia */
+    if(ui.shareCode){
+      h+='<div class="card" style="display:flex;flex-direction:column;gap:12px;text-align:center">'+
+        '<div class="paircode"><div class="code">'+esc(ui.shareCode)+'</div></div>'+
+        '<div style="font-size:13.5px;color:var(--muted)">'+t("shareCode")+'</div></div>';
+    }else{
+      h+='<button class="btn primary" id="sh-new" style="min-height:52px">'+t("shareNew")+'</button>';
+    }
+
+    /* lista osób z dostępem */
+    h+='<div class="card" style="display:flex;flex-direction:column;gap:10px" id="sh-list">'+
+       '<div style="font-size:13.5px;color:var(--muted)">'+t("working")+'</div></div>';
+    h+='<div id="sh-err"></div></div>';
+    app.innerHTML=h;
+
+    document.getElementById("back").onclick=function(){
+      ui.shareFor=null; ui.shareCode=null; ui.screen="settings"; render();
+    };
+    var blad=function(e){
+      document.getElementById("sh-err").innerHTML='<div class="err">'+esc(e.message||"błąd")+'</div>';
+    };
+    var nowy=document.getElementById("sh-new");
+    if(nowy) nowy.onclick=function(){
+      nowy.disabled=true; nowy.textContent=t("working");
+      cloudInvite(p.id,7).then(function(kod){
+        ui.shareCode=(typeof kod==="string")?kod:String(kod);
+        renderShare();
+      }).catch(function(e){ nowy.disabled=false; nowy.textContent=t("shareNew"); blad(e); });
+    };
+
+    cloudAccessList(p.id).then(function(rows){
+      var box=document.getElementById("sh-list");
+      if(!box) return;
+      rows=rows||[];
+      var inni=rows.filter(function(x){ return x.role!=="owner"; });
+      var html='';
+      rows.forEach(function(x){
+        var ja = x.user_id===(AUTH.user||{}).id;
+        html+='<div style="display:flex;align-items:center;gap:10px">'+
+          '<span style="flex:1;font-size:14.5px;font-weight:700;overflow:hidden;text-overflow:ellipsis">'+esc(x.email)+'</span>'+
+          '<span style="font-size:12px;font-weight:700;color:var(--muted2)">'+t(x.role==="owner"?"shareOwner":"shareCarer")+'</span>'+
+          (x.role!=="owner"?'<button class="chipbtn white" data-rev="'+esc(x.user_id)+'" data-mail="'+esc(x.email)+'">'+t("shareRevoke")+'</button>':'')+
+          '</div>';
+      });
+      if(!inni.length) html+='<div style="font-size:13.5px;color:var(--muted)">'+t("shareNobody")+'</div>';
+      box.innerHTML=html;
+      box.querySelectorAll("[data-rev]").forEach(function(b){
+        b.onclick=function(){
+          if(!confirm(t("shareRevokeQ",{e:b.getAttribute("data-mail")}))) return;
+          cloudRevoke(p.id,b.getAttribute("data-rev")).then(function(){ renderShare(); }).catch(blad);
+        };
+      });
+    }).catch(function(e){
+      var box=document.getElementById("sh-list");
+      if(box) box.innerHTML='<div class="err">'+esc(e.message||"błąd")+'</div>';
+    });
+  }
+
   function renderPair(){
     var justCreated=ui.pairCodeFor?profById(ui.pairCodeFor):null;
     var h='<div class="page no-tabs">'+
@@ -3753,6 +4153,14 @@
       db.account.phone=document.getElementById("pr-phone").value.trim();
       var p=newProfile(nm, col, sw.classList.contains("on"), "ward");
       db.profiles.push(p); save();
+      if(MODE==="cloud"){
+        /* w chmurze stary kod parowania nie ma sensu - jest kod zaproszenia,
+           którym dołączy zarówno drugi opiekun, jak i sam podopieczny.
+           Czekamy na zapis apteczki w bazie, bo bez niej nie da się zaprosić. */
+        ui.shareFor=p.id; ui.shareCode=null; ui.screen="share";
+        cloudPush().then(function(){ render(); });
+        return;
+      }
       ui.pairCodeFor=p.id; render();
     };
   }
@@ -3832,6 +4240,16 @@
       });
     });
     if(el=document.getElementById("prof-add")) el.onclick=function(){ ui.sheet=false; ui.screen="pair"; render(); };
+    if(el=document.getElementById("prof-join")) el.onclick=function(){
+      var kod=prompt(t("joinD"));
+      if(!kod) return;
+      cloudJoin(kod).then(function(){
+        return cloudLoadAll();
+      }).then(function(){
+        ui.sheet=false; ui.screen="main"; ui.tab="start"; render();
+        alert(t("joinOk"));
+      }).catch(function(e){ alert(e.message||"nie udało się dołączyć"); });
+    };
     if(el=document.getElementById("sheet-logout")) el.onclick=function(){ doLogout(); };
     if(el=document.getElementById("shop-pharm")) el.onclick=function(){ ui.screen="pharm"; render(); };
   }
@@ -4671,7 +5089,12 @@
          '<div class="code" style="font-size:24px">'+esc(p.code||"")+'</div></div>'+
          '<div style="font-size:12.5px;color:var(--muted2);font-weight:600">'+t("pairCodeD")+'</div>'
         :"")+
-      (p.kind==="ward"?'<button class="btn danger" id="set-del" style="min-height:46px;font-size:14px">'+t("deleteProfile")+'</button>':"")+
+      (MODE==="cloud" && p.owner===(AUTH.user||{}).id
+        ?'<button class="btn secondary" id="set-share" style="min-height:46px;font-size:14px">👥 '+t("shareBtn")+'</button>':"")+
+      (MODE==="cloud" && p.owner && p.owner!==(AUTH.user||{}).id
+        ?'<button class="btn danger" id="set-leave" style="min-height:46px;font-size:14px">'+t("leaveShared")+'</button>':"")+
+      (p.kind==="ward" && !(MODE==="cloud" && p.owner && p.owner!==(AUTH.user||{}).id)
+        ?'<button class="btn danger" id="set-del" style="min-height:46px;font-size:14px">'+t("deleteProfile")+'</button>':"")+
       '</div>';
     /* powiadomienia / niski stan / AI / dane */
     h+='<div class="card" style="display:flex;flex-direction:column;gap:10px">'+
@@ -4722,8 +5145,19 @@
       });
     });
     if(el=document.getElementById("set-simple")) el.onclick=function(){ el.classList.toggle("on"); };
+    if(el=document.getElementById("set-share")) el.onclick=function(){
+      ui.shareFor=p.id; ui.shareCode=null; ui.shareList=null; ui.screen="share"; render();
+    };
+    if(el=document.getElementById("set-leave")) el.onclick=function(){
+      if(!confirm(t("leaveSharedQ",{n:p.name}))) return;
+      cloudRevoke(p.id,(AUTH.user||{}).id).then(function(){
+        return cloudLoadAll();
+      }).then(function(){ ui.screen="main"; ui.tab="start"; render(); })
+        .catch(function(e){ alert(e.message||"nie udało się"); });
+    };
     if(el=document.getElementById("set-del")) el.onclick=function(){
       if(confirm(t("confirmDelProfile",{n:p.name}))){
+        if(MODE==="cloud") cloudDeleteCabinet(p.id);
         db.profiles=db.profiles.filter(function(x){return x.id!==p.id;});
         db.activeId=(ownProfile()||db.profiles[0]||{}).id||null;
         save(); ui.screen="main"; ui.tab="start"; render();
