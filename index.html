@@ -3850,16 +3850,31 @@
     var p=active();
     var m=medId?medById(p,medId):null;
     ui.photo=m?(m.photo||null):null;
+    ui.draft=null;
     ui.suggestState=null; ui.ai=null; ui.baseAsked=null; ui.baseHit=null;
     ui.expVal=m?m.expiry:null;
     ui.ean=m?(m.ean||null):null;
     ui.eanNote=null;
     ui.screen="addMed"; render();
   }
+  /* Formularz bywa przerysowywany w trakcie wpisywania: po zrobieniu zdjęcia
+     i przy każdym odpytaniu synchronizacji. Zanim go odtworzymy, zapamiętujemy
+     to, co użytkownik zdążył wpisać — inaczej wszystko przepada. */
+  function formSnapshot(){
+    var n=document.getElementById("f-name");
+    if(!n) return;
+    var s=document.getElementById("f-subst"), q=document.getElementById("f-qty"), u=document.getElementById("f-unit");
+    ui.draft={ id:ui.editId||null, name:n.value, subst:s?s.value:"", qty:q?q.value:"", unit:u?u.value:"" };
+  }
   function renderAddMed(p){
+    formSnapshot();
     var m=ui.editId?medById(p,ui.editId):null;
-    var name=m?m.name:(ui.prefillName||"");
-    var subst=m?m.substance:"";
+    /* szkic tylko dla tego samego leku - przy zmianie profilu/leku zaczynamy od zapisanych danych */
+    var d=(ui.draft && ui.draft.id===(ui.editId||null))?ui.draft:null;
+    var name=d?d.name:(m?m.name:(ui.prefillName||""));
+    var subst=d?d.subst:(m?m.substance:"");
+    var qtyV=(d&&d.qty!=="")?d.qty:(m?m.qty:10);
+    var unitV=d?d.unit:(m?m.unit:"tabl.");
     var h='<div class="page no-tabs">'+
       '<div class="form-top"><button class="backlink" id="back"><span class="chev">‹</span> '+t("back")+'</button>'+
       '<span class="ttl">'+(m?t("editMedT"):t("addMedT"))+'</span><span class="spacer"></span></div>';
@@ -3874,8 +3889,8 @@
     h+='<div class="duo">'+
       '<div><div class="field-label">'+t("qty")+'</div><div class="stepper">'+
         '<button type="button" id="q-minus">−</button>'+
-        '<span style="display:flex;align-items:baseline;gap:4px"><input id="f-qty" type="number" min="0" inputmode="numeric" value="'+(m?m.qty:10)+'">'+
-        '<select id="f-unit">'+UNITS.map(function(u){return '<option'+((m?m.unit:"tabl.")===u?" selected":"")+'>'+u+'</option>';}).join("")+'</select></span>'+
+        '<span style="display:flex;align-items:baseline;gap:4px"><input id="f-qty" type="number" min="0" inputmode="numeric" value="'+esc(qtyV)+'">'+
+        '<select id="f-unit">'+UNITS.map(function(u){return '<option'+(unitV===u?" selected":"")+'>'+u+'</option>';}).join("")+'</select></span>'+
         '<button type="button" id="q-plus">＋</button></div></div>'+
       '<div><div class="field-label">'+t("expiry")+'</div>'+
         '<button type="button" class="mp-btn" id="f-exp">'+(ui.expVal?esc(fmtMY(ui.expVal)):'<span class="ph">'+t("expiryPh")+'</span>')+'</button></div></div>';
@@ -3916,7 +3931,7 @@
     updateSuggest(p); updateAI(p); updateFacts(p);
   }
   function closeForm(){
-    ui.screen="main"; ui.editId=null; ui.photo=null; ui.fromShopping=null; ui.prefillName=null; ui.expVal=null;
+    ui.screen="main"; ui.editId=null; ui.photo=null; ui.draft=null; ui.fromShopping=null; ui.prefillName=null; ui.expVal=null;
     ui.ean=null; ui.eanNote=null;
     render();
   }
